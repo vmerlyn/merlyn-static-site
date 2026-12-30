@@ -1,8 +1,23 @@
 body {
   margin: 0;
-  font-family: 'Arial', sans-serif;
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.65;
   background: #f4f6f8;
   color: #333;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.125rem, 1.75rem + 1.6vw, 2.875rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
 }
 
 .container {
@@ -17,7 +32,6 @@ header {
   color: #ffffff;
   padding: .5rem 0;
   text-align: center;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 header .container {
@@ -26,16 +40,18 @@ header .container {
 }
 
 .subtitle {
-  font-weight: 400;
-  font-size: 1.4rem;
+  font-weight: 500;
+  font-size: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);
+  line-height: 1.4;
   margin-top: 1rem;
-  font-style: italic;
   opacity: 0.9;
 }
 
 .services h2,
 .cta h2 {
-  font-size: 1.8rem;
+  font-size: clamp(1.625rem, 1.45rem + 0.75vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
   margin-bottom: 1rem;
 }
 
@@ -46,8 +62,9 @@ header .container {
 }
 
 .service h3 {
-  font-family: "Nunito Sans", sans-serif;
-  font-weight: 700;
+  font-size: clamp(1.25rem, 1.18rem + 0.3vw, 1.4rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .service {
@@ -65,8 +82,6 @@ header .container {
   padding: 0;
   list-style: none;
   /* hide default bullets */
-  line-height: 1.6;
-  font-size: 1rem;
 }
 
 .service-list li {
@@ -89,6 +104,7 @@ header .container {
 
 /* Optional subtle styling for emphasis */
 .service-list strong {
+  font-weight: 600;
   color: #111;
 }
 
@@ -101,7 +117,7 @@ header .container {
 }
 
 .cta-email {
-  font-weight: bold;
+  font-weight: 600;
   color: #3E2723;
   margin-top: 1rem;
 }
@@ -152,27 +168,35 @@ footer {
   border-radius: 8px;
   background: white;
   text-align: center;
-  line-height: 1.6;
+  font-size: 1rem;
 }
 
 .flow-step strong {
   display: block;
   color: #0070f3;
-  font-size: 1.1rem;
+  font-size: 1.125rem;
+  font-weight: 600;
   margin-bottom: 0.5rem;
 }
 
 .flow-arrow {
   font-size: 2rem;
   color: #0070f3;
-  font-weight: bold;
+  font-weight: 500;
+  line-height: 1.2;
   flex-shrink: 0;
 }
 
 .cta-action {
   margin-top: 2rem;
-  font-size: 1.1rem;
+  font-size: 1.125rem;
   color: #555;
+}
+
+/* Match the Calendly badge to the site font */
+body .calendly-badge-widget .calendly-badge-content {
+  font-family: inherit;
+  font-weight: 600;
 }
 
 /* Responsive: stack vertically on small screens */
@@ -186,6 +210,8 @@ footer {
   }
 
   .flow-step {
-    max-width: 100%;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 360px;
   }
 }
