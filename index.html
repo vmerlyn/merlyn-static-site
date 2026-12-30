@@ -192,7 +192,7 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Merlyn Software. All rights reserved.</p>
+    <p>&copy; <span id="year">2026</span> Merlyn Software. All rights reserved.</p>
   </footer>
 
   <!-- Calendly popup: if its script has not loaded, the link opens the booking page -->
@@ -204,6 +204,9 @@
         Calendly.initPopupWidget({ url: this.href });
       }
     });
+
+    // Keep the copyright year current; the year in the HTML is the fallback
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
 
