@@ -9,7 +9,7 @@
   <meta name="description"
     content="Fractional CTO specializing in C++, Qt, and image processing. Strategic technical leadership, AI integration, and software modernization for engineering teams. Plus applied AI solutions for small businesses." />
   <meta name="keywords"
-    content="fractional CTO, C++ consulting, Qt developer, image processing, pattern recognition, software architecture, technical leadership, AI automation, engineering modernization, audit sprint, technical roadmap, AI integration" />
+    content="fractional CTO, C++ consulting, Qt developer, image processing, pattern recognition, software architecture, technical leadership, AI automation, engineering modernization, technical roadmap, AI integration" />
   <meta name="author" content="Vibeesh Bose" />
   <meta name="robots" content="index, follow" />
   <meta name="language" content="English" />
@@ -23,16 +23,20 @@
     content="Strategic technical leadership for C++, Qt, and image-driven software products. Build better. Ship faster." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.merlynsoftware.com/" />
-  <meta property="og:image" content="https://www.merlynsoftware.com/images/merlyn-preview.png" />
+  <meta property="og:image" content="https://www.merlynsoftware.com/LI_Background.png" />
+  <meta property="og:image:width" content="3130" />
+  <meta property="og:image:height" content="1054" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Fractional CTO for C++ / Qt / Image Processing Teams" />
   <meta name="twitter:description"
     content="Helping engineering teams modernize, scale, and deliver high-performance C++ and image-driven systems." />
+  <meta name="twitter:image" content="https://www.merlynsoftware.com/LI_Background.png" />
 
+  <link rel="preload" as="image" type="image/webp" href="LI_Background.webp" fetchpriority="high" />
   <link rel="stylesheet" href="styles.css" media="print" onload="this.media='all'" />
   <link rel="icon" type="image/png" href="favicon.png" />
 
-  <!-- Calendly badge widget begin -->
+  <!-- Calendly popup widget begin -->
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 
   <script type="application/ld+json">
@@ -41,7 +45,6 @@
       "@type": "ProfessionalService",
       "name": "Merlyn Software",
       "url": "https://www.merlynsoftware.com",
-      "logo": "https://www.merlynsoftware.com/images/logo.png",
       "description": "Fractional CTO services and applied AI solutions",
       "founder": {
         "@type": "Person",
@@ -50,32 +53,16 @@
       },
       "areaServed": "Worldwide",
       "serviceType": [
-        "Fractional CTO",
-        "C++ Consulting",
-        "Qt Development",
-        "Image Processing",
-        "AI Automation",
+        "Fractional CTO Services",
         "Technical Leadership",
-        "Software Modernization"
-      ],
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Fit Call",
-          "description": "20-30 minute consultation to understand your needs and explore alignment",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        {
-          "@type": "Offer",
-          "name": "Audit Sprint",
-          "description": "Fixed-fee engagement delivering strategy deck, prioritized backlog, and technical roadmap"
-        },
-        {
-          "@type": "Offer",
-          "name": "Retainer / Implementation",
-          "description": "Ongoing retainer or project-based work to execute the roadmap and deliver results"
-        }
+        "C++ and Qt Development",
+        "Image Processing",
+        "Software Architecture",
+        "Software Modernization",
+        "Applied AI",
+        "AI Automation",
+        "AI Search Assistants",
+        "Intelligent Data Extraction"
       ],
       "contactPoint": {
         "@type": "ContactPoint",
@@ -99,17 +86,17 @@
 
 <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 <script type="text/javascript">
-  window.onload = function () {
-    Calendly.initBadgeWidget({
-      url: 'https://calendly.com/vtbose/30min?hide_event_type_details=1',
-      text: 'Schedule a Fit Call',
-      color: '#2563EB',
-      textColor: '#ffffff',
-      branding: true
+  // Open Calendly in a popup; if its script has not loaded, the link opens the booking page
+  document.addEventListener('DOMContentLoaded', function () {
+    document.getElementById('schedule-call').addEventListener('click', function (event) {
+      if (window.Calendly) {
+        event.preventDefault();
+        Calendly.initPopupWidget({ url: this.href });
+      }
     });
-  }
+  });
 </script>
-<!-- Calendly badge widget end -->
+<!-- Calendly popup widget end -->
 
 <body>
   <header>
@@ -183,31 +170,18 @@
       </div>
     </section>
 
-    <section class="cta container" aria-label="Engagement Process">
-      <h2>Let's Talk</h2>
+    <section class="cta" aria-label="Contact">
+      <div class="container">
+        <h2>Let's Talk</h2>
+        <p>Have a project in mind or an engineering challenge you'd like to discuss?</p>
+        <p>Let's start with a 20–30 minute conversation. No obligation.</p>
 
-
-      <div class="engagement-flow">
-        <div class="flow-step">
-          <strong>Fit Call</strong>
-          (20–30 min)<br>
-          Understand your needs, explore alignment
-        </div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-step">
-          <strong>Audit Sprint</strong>
-          (Fixed fee)<br>
-          Strategy deck • Priorities • Roadmap
-        </div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-step">
-          <strong>Implementation</strong>(Retainer)<br>
-          Execute and deliver on the roadmap
+        <div class="cta-contact">
+          <a class="button" id="schedule-call"
+            href="https://calendly.com/vtbose/30min?hide_event_type_details=1">Schedule a Call</a>
+          <a class="cta-email" href="mailto:info@merlynsoftware.com">info@merlynsoftware.com</a>
         </div>
       </div>
-
-      <p class="cta-action">Start with a no-obligation conversation.</p>
-      <p class="cta-email">info@merlynsoftware.com</p>
     </section>
   </main>
 

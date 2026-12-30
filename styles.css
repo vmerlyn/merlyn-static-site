@@ -39,7 +39,7 @@ header {
   min-height: 260px;
   background:
     linear-gradient(90deg, rgba(15, 34, 53, 0.94) 0%, rgba(15, 34, 53, 0.86) 45%, rgba(15, 34, 53, var(--overlay-end)) 100%),
-    #0F2235 url('LI_Background.png') right 25% / cover no-repeat;
+    #0F2235 url('LI_Background.webp') right 25% / cover no-repeat;
   color: #FFFFFF;
 }
 
@@ -83,6 +83,12 @@ header .container {
   border-bottom: 1px solid #D5E2EB;
 }
 
+/* The Let's Talk background separates the last service, so no divider is needed */
+main .service:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
 .service p {
   margin: 0 0 1.5rem;
   color: #52525B;
@@ -113,95 +119,59 @@ header .container {
 }
 
 .cta {
+  background: #EDF4F8;
   text-align: center;
-  padding-bottom: 4rem;
+  padding: 4rem 0;
+}
+
+.cta h2 {
+  color: #19364D;
+  margin-bottom: 1rem;
+}
+
+.cta p {
+  margin: 0 0 0.5rem;
+  color: #52525B;
+}
+
+.cta-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
 }
 
 .cta-email {
   font-weight: 600;
-  color: #18181B;
-  margin: 0;
 }
 
 .button {
   display: inline-block;
-  background: #2563EB;
-  color: white;
+  background: #19364D;
+  color: #FFFFFF;
+  font-weight: 600;
   text-decoration: none;
   padding: 0.75rem 1.5rem;
   border-radius: 4px;
-  margin-top: 1rem;
 }
 
 .button:hover {
-  background: #18181B;
+  background: #0F2235;
 }
 
 footer {
   text-align: center;
   font-size: 0.9rem;
   color: #52525B;
-  padding: 0 0 2rem;
+  padding: 2rem 0;
 }
 
 footer p {
   margin: 0;
 }
 
-/* Engagement Flow Styles */
-.engagement-intro {
-  margin-bottom: 2rem;
-  font-size: 1.1rem;
-  color: #52525B;
-}
-
-.engagement-flow {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  margin: 0 0 3rem;
-  flex-wrap: wrap;
-}
-
-.flow-step {
-  flex: 1;
-  min-width: 180px;
-  max-width: 220px;
-  text-align: center;
-  color: #52525B;
-  font-size: 1rem;
-}
-
-.flow-step strong {
-  display: block;
-  color: #2563EB;
-  font-size: 1.125rem;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-}
-
-.flow-arrow {
-  font-size: 2rem;
-  color: #2563EB;
-  font-weight: 500;
-  line-height: 1.2;
-  flex-shrink: 0;
-}
-
-.cta-action {
-  margin: 0 0 0.5rem;
-  font-size: 1.125rem;
-  color: #52525B;
-}
-
-/* Match the Calendly badge to the site font */
-body .calendly-badge-widget .calendly-badge-content {
-  font-family: inherit;
-  font-weight: 600;
-}
-
-/* Responsive: stack vertically on small screens */
+/* Responsive adjustments for small screens */
 @media (max-width: 768px) {
   .container {
     padding-left: 1.5rem;
@@ -236,22 +206,7 @@ body .calendly-badge-widget .calendly-badge-content {
     margin-bottom: 1.5rem;
   }
 
-  /* Keep the copyright line clear of the Calendly badge */
-  footer {
-    padding-bottom: 5rem;
-  }
-
-  .engagement-flow {
+  .cta-contact {
     flex-direction: column;
-  }
-
-  .flow-arrow {
-    transform: rotate(90deg);
-  }
-
-  .flow-step {
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 360px;
   }
 }
